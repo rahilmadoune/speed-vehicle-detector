@@ -1,0 +1,7 @@
+# Core CV / numeric stack
+opencv-python>=4.8,<5.0
+numpy>=1.24,<3.0
+
+# Detection + tracking (pulls in torch/torchvision automatically;
+# ultralytics will also install `lap` on first run for ByteTrack)
+ultralytics>=8.1,<9.0

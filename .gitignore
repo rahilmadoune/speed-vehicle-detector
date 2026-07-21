@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# YOLO model weights (auto-downloaded on first run — don't commit large binaries)
+*.pt
+
+# Input/output media — these are run artifacts, not source
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.mp4
+*.avi
+*.mov
+speed_log.csv
+
+# Calibration output — specific to whatever video you last calibrated
+calibration.json
+calibration_preview_*.png
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
