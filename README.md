@@ -1,5 +1,7 @@
 # Vehicle Speed Estimation using YOLOv8 & OpenCV
 
+![Demo](assets/demo.gif)
+
 This project tracks vehicles in a video stream and estimates their speeds using YOLOv8 for object detection/tracking and a perspective transform (bird's-eye view) to convert pixel movement into real-world distance.
 
 ## Features
